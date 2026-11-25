@@ -1,2 +1,2 @@
 # AtCoder ABC Contests
-Code I have submitted during previous AtCoder ABC contests.
+Code I have submitted during AtCoder ABC contests.
